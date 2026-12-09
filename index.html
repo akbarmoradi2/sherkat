@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kazemiom | متحدیم برای ایرانی آزاد</title>
+  <meta name="description" content="کازمیوم سازمانی مستقل در حمایت از حقوق بشر، آزادی دیجیتال و دسترسی مردم ایران به اطلاعات بدون محدودیت است.">
+  <meta name="theme-color" content="#101114">
+  <link rel="canonical" href="https://kazemiom.com/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KAZEMIOM">
+  <meta property="og:title" content="Kazemiom | متحدیم برای ایرانی آزاد">
+  <meta property="og:description" content="سازمانی مستقل در حمایت از حقوق بشر، آزادی دیجیتال و آینده‌ای که در آن صدای هیچ ایرانی خاموش نشود.">
+  <meta property="og:url" content="https://kazemiom.com/">
+  <meta property="og:image" content="https://kazemiom.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kazemiom | United for a Free Iran">
+  <meta name="twitter:description" content="An independent organization supporting human rights, digital freedom, and unrestricted access to information for the people of Iran.">
+  <meta name="twitter:image" content="https://kazemiom.com/assets/img/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Fonts: self-hosted, variable, font-display=swap (preloaded subset is the default language) -->
+  <link rel="preload" href="assets/fonts/vazirmatn-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- LCP: the flag poster paints instantly, then the WebGL cloth takes over -->
+  <link rel="preload" as="image" href="assets/img/flag-poster-1760.webp"
+        imagesrcset="assets/img/flag-poster-1050.webp 1050w, assets/img/flag-poster-1760.webp 1760w"
+        imagesizes="100vw" fetchpriority="high">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <script>
+    /* Apply the stored language before first paint to avoid a layout flash. */
+    (function () {
+      try {
+        var lang = localStorage.getItem('kazemiom-lang');
+        if (lang !== 'en' && lang !== 'fa') lang = 'fa';
+        var el = document.documentElement;
+        el.lang = lang;
+        el.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      } catch (e) { /* private mode — defaults stay */ }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "KAZEMIOM",
+    "alternateName": "کازمیوم",
+    "url": "https://kazemiom.com/",
+    "logo": "https://kazemiom.com/assets/img/icon.svg",
+    "description": "An independent organization supporting human rights, digital freedom, and the Iranian people's access to unrestricted information.",
+    "address": { "@type": "PostalAddress", "addressCountry": "CA" }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">پرش به محتوای اصلی</a>
+
+  <!-- ============================= HEADER ============================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-bar" id="header-bar">
+      <a class="brand" href="#top" aria-label="KAZEMIOM">
+        <img class="brand__mark" src="assets/img/emblem.svg" alt="" width="34" height="24" decoding="async">
+        <span class="brand__name">KAZEMIOM</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Main">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#mission" data-i18n="nav.mission">مأموریت ما</a></li>
+          <li><a class="nav-link" href="#rights" data-i18n="nav.rights">حقوق بشر</a></li>
+          <li><a class="nav-link" href="#projects" data-i18n="nav.projects">پروژه‌ها</a></li>
+          <li><a class="nav-link" href="#support" data-i18n="nav.support">حمایت از ما</a></li>
+          <li><a class="nav-link" href="#contact" data-i18n="nav.contact">تماس با ما</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="a11y.lang" aria-label="انتخاب زبان">
+          <button type="button" class="lang-btn" data-lang="fa" aria-pressed="true">فارسی</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--gold btn--sm header-support" href="#support" data-i18n="nav.supportCta">حمایت کنید</a>
+        <button type="button" class="nav-toggle" id="nav-toggle"
+                aria-expanded="false" aria-controls="mobile-menu"
+                data-i18n-aria="a11y.menu" aria-label="منو">
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#mission" data-i18n="nav.mission">مأموریت ما</a></li>
+          <li><a class="mobile-menu__link" href="#rights" data-i18n="nav.rights">حقوق بشر</a></li>
+          <li><a class="mobile-menu__link" href="#projects" data-i18n="nav.projects">پروژه‌ها</a></li>
+          <li><a class="mobile-menu__link" href="#support" data-i18n="nav.support">حمایت از ما</a></li>
+          <li><a class="mobile-menu__link" href="#contact" data-i18n="nav.contact">تماس با ما</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-menu__footer">
+        <div class="lang-switch lang-switch--menu" role="group" data-i18n-aria="a11y.lang" aria-label="انتخاب زبان">
+          <button type="button" class="lang-btn" data-lang="fa" aria-pressed="true">فارسی</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--gold btn--sm" href="#support" data-i18n="nav.supportCta">حمایت کنید</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top">
+      <img class="hero__poster" id="hero-poster"
+           src="assets/img/flag-poster-1760.webp"
+           srcset="assets/img/flag-poster-1050.webp 1050w, assets/img/flag-poster-1760.webp 1760w"
+           sizes="100vw"
+           alt="پرچم تاریخی شیر و خورشید ایران"
+           data-i18n-alt="hero.flagAlt"
+           width="1760" height="1006" fetchpriority="high" decoding="async">
+      <canvas class="hero__canvas" id="flag-canvas" aria-hidden="true"></canvas>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-i18n="hero.eyebrow">سازمانی مستقل · کانادا</p>
+        <h1 class="hero__title">
+          <span class="hero__wordmark">KAZEMIOM</span>
+          <span class="hero__slogan" data-i18n="hero.slogan">متحدیم برای ایرانی آزاد</span>
+        </h1>
+        <p class="hero__sub" data-i18n="hero.sub">برای آزادی، کرامت انسانی و آینده‌ای که در آن صدای هیچ ایرانی خاموش نشود.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold" href="#mission" data-i18n="hero.cta1">مأموریت ما را بشناسید</a>
+          <a class="btn btn--ghost" href="#support" data-i18n="hero.cta2">از ما حمایت کنید</a>
+        </div>
+      </div>
+
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- ============================= MISSION ============================ -->
+    <section class="section section--mission" id="mission">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="section-label" data-i18n="mission.label">مأموریت ما</p>
+          <div class="mission__grid">
+            <h2 class="section-title" data-i18n="mission.title">سازمانی مستقل در خدمت آزادی ایرانیان</h2>
+            <div class="mission__body">
+              <p data-i18n="mission.p1">کازمیوم یک سازمان مستقل است که از حقوق بشر، آزادی دیجیتال و حق مردم ایران در دسترسی به اطلاعات بدون محدودیت حمایت می‌کند. ما باور داریم دسترسی آزاد به اینترنت و آزادی بیان، جدایی‌ناپذیر از کرامت انسانی است.</p>
+              <p data-i18n="mission.p2">مأموریت ما حمایت از آزادی، کرامت انسانی و آینده‌ای است که در آن صدای هیچ ایرانی خاموش نشود. نشان شیر و خورشید برای ما نماد هویت ملی و جستجوی پیوسته ایرانیان برای آزادی است.</p>
+            </div>
+          </div>
+        </div>
+
+        <ul class="pillars">
+          <li class="pillar" data-reveal style="--i:0">
+            <span class="pillar__num" aria-hidden="true">01</span>
+            <h3 class="pillar__title" data-i18n="mission.pillar1Title">حقوق بشر</h3>
+            <p class="pillar__text" data-i18n="mission.pillar1Text">پوشش و مستندسازی موضوعات حقوق بشری با نگاهی مستقل و مسئول.</p>
+          </li>
+          <li class="pillar" data-reveal style="--i:1">
+            <span class="pillar__num" aria-hidden="true">02</span>
+            <h3 class="pillar__title" data-i18n="mission.pillar2Title">آزادی دیجیتال</h3>
+            <p class="pillar__text" data-i18n="mission.pillar2Text">تلاش برای دسترسی پایدار مردم ایران به اینترنت آزاد و بی‌محدودیت.</p>
+          </li>
+          <li class="pillar" data-reveal style="--i:2">
+            <span class="pillar__num" aria-hidden="true">03</span>
+            <h3 class="pillar__title" data-i18n="mission.pillar3Title">ایران آزاد</h3>
+            <p class="pillar__text" data-i18n="mission.pillar3Text">حمایت از حق تعیین سرنوشت و آینده‌ای که مردم ایران خود بر می‌گزینند.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ========================= HUMAN RIGHTS =========================== -->
+    <section class="section section--rights" id="rights">
+      <div class="container">
+        <div class="section-head section-head--row" data-reveal>
+          <div>
+            <p class="section-label" data-i18n="rights.label">حقوق بشر</p>
+            <h2 class="section-title" data-i18n="rights.title">روایت‌هایی که نباید فراموش شوند</h2>
+          </div>
+          <p class="section-intro" data-i18n="rights.intro">در این بخش موضوعاتی را که بر زندگی روزمره مردم ایران اثر می‌گذارند، با نگاهی تحلیلی و مستقل مرور می‌کنیم. هر مطلب به‌زودی با تاریخ انتشار، منابع معتبر و نام نویسنده تکمیل خواهد شد.</p>
+        </div>
+        <p class="section-note" data-reveal data-i18n="stories.note">یادداشت سردبیری: این مطالب موضوعی و توضیحی‌اند، نه گزارش‌های خبری تأییدشده؛ ادعاهای خاص تنها پس از استناد به منابع معتبر منتشر می‌شوند.</p>
+
+        <div class="story-grid">
+          <article class="story story--featured" data-story="1" data-reveal>
+            <div class="story__media">
+              <img src="assets/img/editorial/rights-1200.webp"
+                   srcset="assets/img/editorial/rights-480.webp 480w, assets/img/editorial/rights-800.webp 800w, assets/img/editorial/rights-1200.webp 1200w"
+                   sizes="(max-width: 768px) 100vw, 58vw"
+                   width="1200" height="667" alt="مردمی که در خیابانی در نور غروب در کنار یکدیگر گام برمی‌دارند"
+                   data-i18n-alt="story.1.alt" decoding="async">
+            </div>
+            <div class="story__body">
+              <span class="story__tag" data-i18n="story.1.cat">حقوق بشر</span>
+              <h3 class="story__title" data-i18n="story.1.title">سرکوب مردم ایران و نقض حقوق بنیادین</h3>
+              <p class="story__desc" data-i18n="story.1.desc">گزارش‌ها و مستنداتی درباره نقض حقوق بشر، محدودیت علیه اعتراض مسالمت‌آمیز و برخورد با شهروندان ایرانی.</p>
+              <div class="story__meta" data-article-meta="1" hidden></div>
+              <span class="story__link is-pending" data-article-cta="1" data-i18n="stories.pending">به‌زودی</span>
+            </div>
+          </article>
+
+          <article class="story" data-story="2" data-reveal>
+              <div class="story__media">
+                <img src="assets/img/editorial/internet-800.webp"
+                     srcset="assets/img/editorial/internet-480.webp 480w, assets/img/editorial/internet-800.webp 800w, assets/img/editorial/internet-1200.webp 1200w"
+                     sizes="(max-width: 768px) 100vw, 32vw"
+                     width="800" height="437" alt="نور آبی صفحه گوشی در تاریکی، چهره‌ای که تنها با نور صفحه روشن شده است"
+                     data-i18n-alt="story.2.alt" loading="lazy" decoding="async">
+              </div>
+              <div class="story__body">
+                <span class="story__tag" data-i18n="story.2.cat">آزادی اینترنت</span>
+                <h3 class="story__title" data-i18n="story.2.title">قطع اینترنت؛ خاموش کردن صدای یک ملت</h3>
+                <p class="story__desc" data-i18n="story.2.desc">چگونه قطعی اینترنت، سانسور و محدودیت‌های دیجیتال بر ارتباطات، دسترسی به اطلاعات، آزادی بیان و زندگی روزمره در ایران اثر می‌گذارد.</p>
+                <div class="story__meta" data-article-meta="2" hidden></div>
+                <span class="story__link is-pending" data-article-cta="2" data-i18n="stories.pending">به‌زودی</span>
+              </div>
+            </article>
+
+            <article class="story" data-story="3" data-reveal>
+              <div class="story__media">
+                <img src="assets/img/editorial/economy-800.webp"
+                     srcset="assets/img/editorial/economy-480.webp 480w, assets/img/editorial/economy-800.webp 800w, assets/img/editorial/economy-1200.webp 1200w"
+                     sizes="(max-width: 768px) 100vw, 32vw"
+                     width="800" height="444" alt="راهروی سرپوشیده و خالی یک بازار قدیمی با نوری ملایم"
+                     data-i18n-alt="story.3.alt" loading="lazy" decoding="async">
+              </div>
+              <div class="story__body">
+                <span class="story__tag" data-i18n="story.3.cat">اقتصاد</span>
+                <h3 class="story__title" data-i18n="story.3.title">بحران اقتصادی و فشار بر زندگی مردم ایران</h3>
+                <p class="story__desc" data-i18n="story.3.desc">اثر بی‌ثباتی اقتصادی، تورم، افزایش هزینه‌های زندگی و تنگنای معیشتی بر خانواده‌های ایرانی.</p>
+                <div class="story__meta" data-article-meta="3" hidden></div>
+                <span class="story__link is-pending" data-article-cta="3" data-i18n="stories.pending">به‌زودی</span>
+              </div>
+            </article>
+
+          <article class="story story--half" data-story="4" data-reveal>
+            <div class="story__media">
+              <img src="assets/img/editorial/heritage-800.webp"
+                   srcset="assets/img/editorial/heritage-480.webp 480w, assets/img/editorial/heritage-800.webp 800w, assets/img/editorial/heritage-1200.webp 1200w"
+                   sizes="(max-width: 768px) 100vw, 48vw"
+                   width="800" height="444" alt="ستون‌های سنگی تخت جمشید در نور طلایی غروب"
+                   data-i18n-alt="story.4.alt" loading="lazy" decoding="async">
+            </div>
+            <div class="story__body">
+              <span class="story__tag" data-i18n="story.4.cat">میراث فرهنگی</span>
+              <h3 class="story__title" data-i18n="story.4.title">میراث ایران؛ حفاظت از تاریخ و هویت یک ملت</h3>
+              <p class="story__desc" data-i18n="story.4.desc">اهمیت حفاظت از بناهای تاریخی از جمله تخت جمشید و پاسداری از میراث فرهنگی شگفت‌انگیز ایران.</p>
+              <div class="story__meta" data-article-meta="4" hidden></div>
+              <span class="story__link is-pending" data-article-cta="4" data-i18n="stories.pending">به‌زودی</span>
+            </div>
+          </article>
+
+          <article class="story story--half" data-story="5" data-reveal>
+            <div class="story__media">
+              <img src="assets/img/editorial/freedom-800.webp"
+                   srcset="assets/img/editorial/freedom-480.webp 480w, assets/img/editorial/freedom-800.webp 800w, assets/img/editorial/freedom-1200.webp 1200w"
+                   sizes="(max-width: 768px) 100vw, 48vw"
+                   width="800" height="339" alt="سیلوئت تک‌فردی بر فراز تپه در برابر آسمان طلوع آفتاب"
+                   data-i18n-alt="story.5.alt" loading="lazy" decoding="async">
+            </div>
+            <div class="story__body">
+              <span class="story__tag" data-i18n="story.5.cat">دموکراسی</span>
+              <h3 class="story__title" data-i18n="story.5.title">آینده‌ای آزاد؛ حق انتخاب برای مردم ایران</h3>
+              <p class="story__desc" data-i18n="story.5.desc">اهمیت کرامت انسانی، آزادی‌های فردی، اصول دموکراتیک و حق مردم در تعیین سرنوشت خود.</p>
+              <div class="story__meta" data-article-meta="5" hidden></div>
+              <span class="story__link is-pending" data-article-cta="5" data-i18n="stories.pending">به‌زودی</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================ PROJECTS ============================ -->
+    <section class="section section--projects" id="projects">
+      <div class="projects__bg" aria-hidden="true">
+        <img src="assets/img/editorial/project-bg-1200.webp" alt="" width="1200" height="654" loading="lazy" decoding="async">
+      </div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="section-label section-label--gold" data-i18n="projects.label">پروژه‌ها</p>
+        </div>
+
+        <div class="project">
+          <div class="project__info" data-reveal>
+            <div class="project__brand">
+              <span class="project__logo" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7 4.5 5.6v5.7c0 4.6 3.2 8.9 7.5 10 4.3-1.1 7.5-5.4 7.5-10V5.6L12 2.7Z"/><path d="M9.2 12.1l1.9 1.9 3.7-3.8"/></svg>
+              </span>
+              <span class="project__name">HardVPN</span>
+            </div>
+            <h2 class="section-title" data-i18n="hardvpn.title">دسترسی آزاد به اینترنت، بدون مرز</h2>
+            <p class="project__desc" data-i18n="hardvpn.desc">HardVPN یکی از پروژه‌های اصلی Kazemiom است؛ سرویسی با هدف کمک به مردم ایران برای دسترسی به اینترنت آزاد و ارتباط بدون محدودیت. این پروژه با تمرکز بر دسترسی آسان و تجربه کاربری ساده توسعه یافته است.</p>
+
+            <div class="project__actions">
+              <a class="btn btn--gold" href="https://hardvpn.net" target="_blank" rel="noopener noreferrer" data-i18n="hardvpn.visit">مشاهده وب‌سایت HardVPN</a>
+              <a class="store-btn" data-config="stores.googlePlay">
+                <svg class="store-btn__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.6 2.4 14.5 12 3.6 21.6c-.4-.3-.6-.8-.6-1.4V3.8c0-.6.2-1.1.6-1.4Zm12.1 10.7 2.6 2.3-11.4 6.4 8.8-8.7Zm3.9-2.1c.7.4 1.1 1 1.1 1.7s-.4 1.3-1.1 1.7l-2.3 1.3-2.8-2.5 2.8-2.5 2.3 1.3ZM6.9 2.2l11.4 6.4-2.6 2.3-8.8-8.7Z"/></svg>
+                <span class="store-btn__text"><span class="store-btn__sub" data-i18n="hardvpn.storeGet">دریافت از</span><span class="store-btn__name">Google Play</span></span>
+              </a>
+              <a class="store-btn" data-config="stores.appStore">
+                <svg class="store-btn__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.8 1.1 9 .7 1.1 1.6 2.3 2.8 2.3 1.1 0 1.5-.7 2.9-.7 1.3 0 1.7.7 2.9.7 1.2 0 2-1.1 2.7-2.2.9-1.3 1.2-2.5 1.2-2.6-.1 0-2.3-.9-2.3-3.6ZM14.2 5.4c.6-.8 1-1.8.9-2.9-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.8-.9 2.8 1 .1 2-.5 2.7-1.3Z"/></svg>
+                <span class="store-btn__text"><span class="store-btn__sub" data-i18n="hardvpn.storeGet">دریافت از</span><span class="store-btn__name">App Store</span></span>
+              </a>
+            </div>
+
+            <p class="project__statement" data-i18n="hardvpn.statement">میلیون‌ها ایرانی هم‌اکنون از طریق HardVPN به اینترنت متصل می‌شوند.</p>
+
+            <ul class="stats">
+              <li class="stat">
+                <span class="stat__value" data-stat="users">—</span>
+                <span class="stat__label" data-i18n="hardvpn.statUsers">کاربران فعال</span>
+              </li>
+              <li class="stat">
+                <span class="stat__value" data-stat="uptime">—</span>
+                <span class="stat__label" data-i18n="hardvpn.statUptime">آپ‌تایم شبکه</span>
+              </li>
+              <li class="stat">
+                <span class="stat__value" data-stat="bandwidth">—</span>
+                <span class="stat__label" data-i18n="hardvpn.statBandwidth">ترافیک ماهانه</span>
+              </li>
+            </ul>
+            <p class="stats-note" data-i18n="hardvpn.statsNote">آمار رسمی و تأییدشده به‌زودی در این بخش منتشر می‌شود.</p>
+          </div>
+
+          <div class="project__visual" data-reveal style="--i:1" aria-hidden="true">
+            <div class="phone">
+              <div class="phone__frame">
+                <div class="phone__screen">
+                  <div class="phone__status"><span>9:41</span><span class="phone__status-icons"><i></i><i></i><i></i></span></div>
+                  <div class="phone__app">
+                    <div class="phone__app-head">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.7 4.5 5.6v5.7c0 4.6 3.2 8.9 7.5 10 4.3-1.1 7.5-5.4 7.5-10V5.6L12 2.7Z"/></svg>
+                      <span>HardVPN</span>
+                    </div>
+                    <div class="phone__power">
+                      <span class="phone__ring"></span>
+                      <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v9"/><path d="M6.8 6.8a7.5 7.5 0 1 0 10.4 0"/></svg>
+                    </div>
+                    <p class="phone__state" data-i18n="hardvpn.uiConnected">متصل</p>
+                    <p class="phone__tunnel" data-i18n="hardvpn.uiTunnel">تونل امن برقرار است</p>
+                    <div class="phone__server">
+                      <span class="phone__server-dot"></span>
+                      <span data-i18n="hardvpn.uiAuto">اتوماتیک</span>
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+                    </div>
+                    <div class="phone__tabs">
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m3 11 9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9Z"/></svg>
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+                      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.9 2.9l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-3-1.2l-.1.1a2 2 0 1 1-2.9-2.9l.1-.1A1.7 1.7 0 0 0 3.7 15H3.5a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.2-3l-.1-.1a2 2 0 1 1 2.9-2.9l.1.1a1.7 1.7 0 0 0 2.9-1.2V3.7a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 2.9 1.2l.1-.1a2 2 0 1 1 2.9 2.9l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.6 1.2Z"/></svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span class="phone__glow" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= SUPPORT ============================ -->
+    <section class="section section--support" id="support">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="section-label section-label--gold" data-i18n="support.label">حمایت از ما</p>
+          <h2 class="section-title" data-i18n="support.title">با حمایت شما، ارتباط ادامه پیدا می‌کند</h2>
+          <p class="section-intro" data-i18n="support.text">حمایت مالی شما به تأمین هزینه‌های زیرساخت، نگهداری سرورها و توسعه دسترسی رایگان مردم ایران به اینترنت آزاد کمک می‌کند. با همراهی شما می‌توانیم این مسیر را ادامه دهیم.</p>
+        </div>
+
+        <div class="support__grid">
+          <div class="support__visual" data-reveal aria-hidden="true">
+            <svg class="support__art" viewBox="0 0 340 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- connection network -->
+              <g class="support__net" stroke="#c29a45" stroke-opacity="0.55" stroke-width="1.2">
+                <path d="M60 92 128 58M128 58l74 16M70 176l62-32M202 74l58 46M130 144l72-70M130 144l76 44M206 188l54-68M70 176l60 44M190 220l70-32"/>
+              </g>
+              <g fill="#e8dfcd">
+                <circle cx="60" cy="92" r="4.5"/><circle cx="128" cy="58" r="5.5"/><circle cx="202" cy="74" r="4.5"/>
+                <circle cx="70" cy="176" r="5"/><circle cx="130" cy="144" r="4"/><circle cx="206" cy="188" r="5.5"/>
+                <circle cx="260" cy="120" r="4.5"/><circle cx="190" cy="220" r="4.5"/><circle cx="130" cy="220" r="4"/>
+              </g>
+              <!-- heart -->
+              <path class="support__heart" d="M170 118c-14-13-44-30-58-47-11-13-6-33 12-38 15-4 30 3 37 16 7-13 22-20 37-16 18 5 23 25 12 38-14 17-44 34-40 47Z"
+                    fill="#c29a45" fill-opacity="0.16" stroke="#d9b76e" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M170 106c-8-8-26-19-34-29-7-8-4-20 7-23 9-3 19 2 23 10 4-8 14-13 23-10 11 3 14 15 7 23-8 10-26 21-26 29Z" fill="#c29a45" fill-opacity="0.35"/>
+              <!-- cradling hands -->
+              <path d="M52 208c14 26 44 46 84 50" stroke="#e8dfcd" stroke-width="7" stroke-linecap="round"/>
+              <path d="M288 208c-14 26-44 46-84 50" stroke="#e8dfcd" stroke-width="7" stroke-linecap="round"/>
+              <path d="M40 196c10 8 22 14 34 17M300 196c-10 8-22 14-34 17" stroke="#c29a45" stroke-width="5" stroke-linecap="round"/>
+              <path class="support__pulse" d="M170 160v34" stroke="#d9b76e" stroke-width="2" stroke-dasharray="4 7" stroke-linecap="round"/>
+            </svg>
+          </div>
+
+          <div class="support__methods">
+            <article class="method" data-reveal>
+              <div class="method__head">
+                <span class="method__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h13.5a3 3 0 0 1 0 6H8a3 3 0 0 0 0 6h13"/><path d="M3 6.5v12"/></svg>
+                </span>
+                <h3 class="method__title">PayPal</h3>
+              </div>
+              <p class="method__desc" data-i18n="support.paypalDesc">کمک مالی امن و سریع از طریق PayPal، مستقیماً به پشتیبانی زیرساخت‌های پروژه.</p>
+              <a class="btn btn--gold method__btn" data-config="paypalUrl" data-i18n="support.paypalBtn">حمایت از طریق PayPal</a>
+              <span class="method__note" data-pending-note hidden data-i18n="common.pending">لینک پرداخت به‌زودی فعال می‌شود</span>
+            </article>
+
+            <article class="method" data-reveal style="--i:1">
+              <div class="method__head">
+                <span class="method__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 8.5h5a2 2 0 0 1 0 4h-5m0 0h5.5a2 2 0 0 1 0 4H9.5m0-8v8m0-4h2.5M12 6.5v2m0 7v2"/></svg>
+                </span>
+                <h3 class="method__title" data-i18n="support.cryptoTitle">ارز دیجیتال</h3>
+              </div>
+              <p class="method__desc" data-i18n="support.cryptoDesc">کمک با بیت‌کوین، اتریوم یا تتر (USDT). آدرس کیف‌پول‌ها پس از تأیید رسمی در همین بخش منتشر می‌شوند.</p>
+              <ul class="coins">
+                <li class="coin">
+                  <span class="coin__sym">BTC</span>
+                  <span class="coin__addr" data-config="crypto.btc" data-i18n="support.addrPending">آدرس به‌زودی</span>
+                  <button type="button" class="coin__copy" data-copy="crypto.btc" data-i18n-aria="support.copy" aria-label="کپی آدرس" disabled>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  </button>
+                </li>
+                <li class="coin">
+                  <span class="coin__sym">ETH</span>
+                  <span class="coin__addr" data-config="crypto.eth" data-i18n="support.addrPending">آدرس به‌زودی</span>
+                  <button type="button" class="coin__copy" data-copy="crypto.eth" data-i18n-aria="support.copy" aria-label="کپی آدرس" disabled>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  </button>
+                </li>
+                <li class="coin">
+                  <span class="coin__sym">USDT</span>
+                  <span class="coin__addr" data-config="crypto.usdt" data-i18n="support.addrPending">آدرس به‌زودی</span>
+                  <button type="button" class="coin__copy" data-copy="crypto.usdt" data-i18n-aria="support.copy" aria-label="کپی آدرس" disabled>
+                    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  </button>
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <p class="transparency" data-reveal>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 2.7 4.5 5.6v5.7c0 4.6 3.2 8.9 7.5 10 4.3-1.1 7.5-5.4 7.5-10V5.6L12 2.7Z"/></svg>
+          <span data-i18n="support.transparency">شفافیت: تمامی کمک‌ها صرف زیرساخت، نگهداری سرورها و توسعه دسترسی رایگان مردم ایران به اینترنت آزاد می‌شود.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================= CONTACT ============================ -->
+    <section class="section section--contact" id="contact">
+      <div class="container contact__grid">
+        <div data-reveal>
+          <p class="section-label" data-i18n="contact.label">تماس با ما</p>
+          <h2 class="section-title" data-i18n="contact.title">با ما در ارتباط باشید</h2>
+          <p class="section-intro" data-i18n="contact.text">برای همکاری، درخواست‌های رسانه‌ای یا پرسش‌های عمومی، خوشحالیم از شما بشنویم.</p>
+        </div>
+        <dl class="contact__list" data-reveal style="--i:1">
+          <div class="contact__item">
+            <dt data-i18n="contact.emailLabel">رایانامه</dt>
+            <dd><span class="contact__value is-placeholder" data-config="contactEmail" data-i18n="contact.emailPending">ایمیل رسمی به‌زودی</span></dd>
+          </div>
+          <div class="contact__item">
+            <dt data-i18n="contact.locationLabel">موقعیت</dt>
+            <dd><span class="contact__value" data-i18n="contact.location">کانادا</span></dd>
+          </div>
+          <div class="contact__item">
+            <dt data-i18n="contact.registrationLabel">ثبت سازمان</dt>
+            <dd><span class="contact__value is-placeholder" data-config="registration" data-i18n="contact.registrationPending">اطلاعات ثبت به‌زودی</span></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="KAZEMIOM">
+            <img class="brand__mark" src="assets/img/emblem.svg" alt="" width="34" height="24" loading="lazy" decoding="async">
+            <span class="brand__name">KAZEMIOM</span>
+          </a>
+          <p class="footer__desc" data-i18n="footer.desc">ابتکاری مستقل در حمایت از حقوق بشر، آزادی دیجیتال و دسترسی به اطلاعات.</p>
+        </div>
+
+        <nav class="footer__col" aria-label="Footer">
+          <h2 class="footer__heading" data-i18n="footer.navTitle">پیوندها</h2>
+          <ul class="footer__links">
+            <li><a href="#mission" data-i18n="nav.mission">مأموریت ما</a></li>
+            <li><a href="#rights" data-i18n="nav.rights">حقوق بشر</a></li>
+            <li><a href="#projects" data-i18n="nav.projects">پروژه‌ها</a></li>
+            <li><a href="#support" data-i18n="nav.support">حمایت از ما</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">تماس با ما</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h2 class="footer__heading" data-i18n="footer.socialTitle">ما را دنبال کنید</h2>
+          <ul class="footer__social" id="social-links"></ul>
+          <p class="footer__social-pending" data-i18n="footer.socialPending" id="social-pending">لینک کانال‌های رسمی به‌زودی افزوده می‌شود.</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© <span id="year">2026</span> KAZEMIOM. <span data-i18n="footer.rights">تمامی حقوق محفوظ است.</span></p>
+        <ul class="footer__legal">
+          <li><a href="privacy.html" data-i18n="footer.privacy">حریم خصوصی</a></li>
+          <li><a href="terms.html" data-i18n="footer.terms">شرایط استفاده</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
