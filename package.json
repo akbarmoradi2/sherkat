@@ -1,0 +1,24 @@
+{
+  "name": "kazemiom-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kazemiom — bilingual (Persian/English) static website for an independent human rights & digital freedom organization.",
+  "type": "module",
+  "scripts": {
+    "serve": "python3 -m http.server 8080",
+    "build:assets": "node scripts/build-assets.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/smoke.test.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "check": "npm run validate && npm test"
+  },
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "html-validate": "^9.5.3",
+    "jsdom": "^26.0.0",
+    "lighthouse": "^12.6.0",
+    "puppeteer-core": "^24.10.0",
+    "@sparticuz/chromium": "^137.0.0"
+  }
+}
