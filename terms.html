@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-lang="fa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KAZEMIOM — شرایط استفاده</title>
+  <meta name="description" content="شرایط استفاده از وب‌سایت KAZEMIOM.">
+  <meta name="theme-color" content="#0d0f0e">
+  <link rel="icon" type="image/svg+xml" href="assets/images/lion-and-sun.svg">
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("kazemiom-lang") === "en" ? "en" : "fa";
+        var el = document.documentElement;
+        el.lang = lang;
+        el.dir = lang === "en" ? "ltr" : "rtl";
+        el.setAttribute("data-lang", lang);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">پرش به محتوای اصلی</a>
+
+  <header class="nav is-scrolled" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="KAZEMIOM">
+        <img class="nav__emblem" src="assets/images/lion-and-sun.svg" alt="" width="42" height="31" aria-hidden="true">
+        <span class="nav__wordmark">KAZEMIOM</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="index.html#mission" data-i18n="nav.mission">مأموریت ما</a>
+        <a href="index.html#stories" data-i18n="nav.stories">داستان‌ها</a>
+        <a href="index.html#hardvpn" data-i18n="nav.hardvpn">HardVPN</a>
+        <a href="index.html#support" data-i18n="nav.support">حمایت از ما</a>
+        <a href="index.html#contact" data-i18n="nav.contact">تماس با ما</a>
+      </nav>
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.langAria" aria-label="انتخاب زبان">
+          <button type="button" class="lang-btn" data-set-lang="fa">فارسی</button>
+          <span class="lang-switch__sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-set-lang="en">English</button>
+        </div>
+        <a class="btn btn--gold nav__cta" href="index.html#support" data-i18n="nav.support">حمایت از ما</a>
+        <button type="button" class="burger" id="burger"
+                data-i18n-attr="aria-label:nav.menuAria"
+                aria-label="باز و بسته کردن منوی اصلی" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Mobile">
+      <a href="index.html#mission" data-i18n="nav.mission">مأموریت ما</a>
+      <a href="index.html#stories" data-i18n="nav.stories">داستان‌ها</a>
+      <a href="index.html#hardvpn" data-i18n="nav.hardvpn">HardVPN</a>
+      <a href="index.html#support" data-i18n="nav.support">حمایت از ما</a>
+      <a href="index.html#contact" data-i18n="nav.contact">تماس با ما</a>
+      <a href="privacy.html" data-i18n="footer.privacy">حریم خصوصی</a>
+      <a href="terms.html" data-i18n="footer.terms">شرایط استفاده</a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div class="lang-switch lang-switch--big" role="group" data-i18n-attr="aria-label:nav.langAria" aria-label="انتخاب زبان">
+        <button type="button" class="lang-btn" data-set-lang="fa">فارسی</button>
+        <span class="lang-switch__sep" aria-hidden="true">|</span>
+        <button type="button" class="lang-btn" data-set-lang="en">English</button>
+      </div>
+      <a class="btn btn--gold" href="index.html#support" data-i18n="nav.support">حمایت از ما</a>
+    </div>
+  </div>
+
+  <main id="main" class="legal-page">
+    <section class="section section--dark">
+      <div class="container legal-doc">
+        <header class="section__head reveal">
+          <span class="section__label">KAZEMIOM</span>
+          <h1 class="section__title" data-i18n="terms.title">حریم خصوصی</h1>
+          <p class="section__lead" data-i18n="terms.intro">با استفاده از وب‌سایت KAZEMIOM شرایط زیر را می‌پذیرید. لطفاً این سند را با دقت مطالعه کنید.</p>
+        </header>
+
+        <div class="draft-banner reveal" role="note">
+          <span aria-hidden="true">⚠</span>
+          <span><strong data-i18n="support.comingSoon">به‌زودی</strong> — <span data-i18n="legal.draft">این سند پیش‌نویس است و پیش از انتشار نهایی نیازمند بازبینی حقوقی است.</span></span>
+        </div>
+
+        <div class="reveal">
+          <h2 data-i18n="terms.h1">استفاده از وب‌سایت</h2>
+          <p data-i18n="terms.p1">محتوای این وب‌سایت صرفاً باهدف اطلاع‌رسانی ارائه می‌شود. استفاده از آن باید قانونی و محترمانه باشد و به حقوق دیگران آسیبی وارد نکند.</p>
+          <h2 data-i18n="terms.h2">مالکیت فکری</h2>
+          <p data-i18n="terms.p2">نشان شیر و خورشید، نام KAZEMIOM و محتوای اختصاصی این وب‌سایت متعلق به KAZEMIOM است. بازتولید تجاری بدون اجازهٔ کتبی مجاز نیست.</p>
+          <h2 data-i18n="terms.h3">پرداخت‌ها و کمک‌های مالی</h2>
+          <p data-i18n="terms.p3">کمک‌های مالی داوطلبانه است. نشانی‌ها و لینک‌های پرداخت تنها پس از تأیید رسمی در وب‌سایت قرار می‌گیرند و مسئولیتی در قبال ارسال به نشانی‌های تأییدنشده بر عهدهٔ ما نیست.</p>
+          <h2 data-i18n="terms.h4">پیوندهای خارجی</h2>
+          <p data-i18n="terms.p4">این وب‌سایت ممکن است به وب‌سایت‌های ثالث مانند HardVPN پیوند داشته باشد. محتوا و عملکرد این وب‌سایت‌ها خارج از کنترل KAZEMIOM است.</p>
+          <h2 data-i18n="terms.h5">سقف مسئولیت</h2>
+          <p data-i18n="terms.p5">محتوای وب‌سایت «به‌صورت موجود» ارائه می‌شود و بدون ضمانت صریح است. KAZEMIOM در قبال خسارات ناشی از استفاده از وب‌سایت مسئولیتی ندارد.</p>
+          <h2 data-i18n="terms.h6">تغییرات</h2>
+          <p data-i18n="terms.p6">این شرایط ممکن است به‌روزرسانی شود. ادامهٔ استفاده از وب‌سایت به‌معنای پذیرش نسخهٔ به‌روزشده است.</p>
+
+          <a class="btn btn--ghost legal-back" href="index.html" data-i18n="legal.back">بازگشت به صفحهٔ اصلی</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="nav__brand" href="index.html">
+          <img class="nav__emblem" src="assets/images/lion-and-sun.svg" alt="" width="42" height="31" aria-hidden="true">
+          <span class="nav__wordmark">KAZEMIOM</span>
+        </a>
+        <p data-i18n="footer.desc">سازمانی مستقر در کانادا برای حقوق بشر، آزادی دیجیتال و آینده‌ای آزاد برای ایران.</p>
+        <div class="footer__socials" id="footerSocials"></div>
+      </div>
+      <nav class="footer__col">
+        <h4 data-i18n="footer.explore">کاوش</h4>
+        <a href="index.html#mission" data-i18n="nav.mission">مأموریت ما</a>
+        <a href="index.html#stories" data-i18n="nav.stories">داستان‌ها</a>
+        <a href="index.html#hardvpn" data-i18n="nav.hardvpn">HardVPN</a>
+      </nav>
+      <nav class="footer__col">
+        <h4 data-i18n="footer.support">حمایت</h4>
+        <a href="index.html#support" data-i18n="nav.support">حمایت از ما</a>
+        <a href="index.html#contact" data-i18n="nav.contact">تماس با ما</a>
+        <a href="https://hardvpn.net" target="_blank" rel="noopener">HardVPN</a>
+      </nav>
+      <nav class="footer__col">
+        <h4 data-i18n="footer.legal">حقوقی</h4>
+        <a href="privacy.html" data-i18n="footer.privacy">حریم خصوصی</a>
+        <a href="terms.html" data-i18n="footer.terms">شرایط استفاده</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> KAZEMIOM. <span data-i18n="footer.rights">تمام حقوق محفوظ است.</span></p>
+      <a href="#main" class="footer__top" aria-label="Top">↑</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
